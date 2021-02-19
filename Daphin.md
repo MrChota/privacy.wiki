@@ -17,7 +17,7 @@ Once more the user has to confirm if he or she really wants to send the message 
 selected amount of recipients.
 
 
-#Liences 
+#LICENSE
 
                   GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
